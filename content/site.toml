@@ -58,7 +58,7 @@ label_note = "Repository: rescue-ois."
 authors = "Aditya Sissodiya, Eric Chiquito, Johan Kristiansson, and Ulf Bodin"
 status_key = "preparation"
 status_label = "In preparation"
-status_detail = "Approximately halfway to submission."
+status_detail = "Approximately halfway to submission. An earlier version, \"Authority-Aligned Linearization for Rescue-Service Incident Response over Intermittent Edge Networks\" (paper 1571311054), was submitted to IEEE NCA 2026; on 10 September 2026 it was not selected for the main track and was redirected to an NCA workshop."
 summary = "Studies command succession in rescue-service incident response over intermittent links: who may give orders when the incident commander is cut off, how disconnected devices enforce that, and how orders given in the meantime are reconciled."
 to_confirm = ["Target venue (the repository README names ACM Transactions on Cyber-Physical Systems)", "Submission target date"]
 
@@ -70,6 +70,15 @@ access = "sign-in"
 [[research.links]]
 label = "Repository"
 url = "https://github.com/adityasissodiya/rescue-ois"
+
+# The anonymised NCA 2026 submission and the decision email with its three reviews.
+[[research.links]]
+label = "NCA 2026 submission (PDF)"
+url = "assets/docs/rescue-nca2026-submission.pdf"
+
+[[research.links]]
+label = "NCA 2026 decision and reviews (PDF)"
+url = "assets/docs/rescue-nca2026-decision-2026-09-10.pdf"
 
 [[research]]
 label = "Task-Scoped Authorization for Local AI Agents"
