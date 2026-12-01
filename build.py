@@ -273,11 +273,11 @@ def render_thesis(c: dict) -> str:
 </section>"""
 
 
-def render_courses(c: dict) -> str:
+def render_courses(c: dict, base: str) -> str:
     rows = []
     for k in c["courses"]:
         title = e(k["title"]) if k["title"] else f"Current LTU course {unknown('title to add')}"
-        workspace = "".join(link(l) for l in k.get("links", []))
+        workspace = "".join(link(l, base) for l in k.get("links", []))
         ws_cell = (
             f'<td data-label="Workspace">{workspace}</td>' if workspace
             else '<td data-label="Workspace" class="empty"><span class="meta">—</span></td>'
@@ -359,7 +359,7 @@ def render_links(c: dict) -> str:
     p = c["profile"]
     public = list(p["links"]) + [{"label": f"Email: {p['email']}", "url": f"mailto:{p['email']}"}]
     working = [l for r in c["research"] for l in r.get("links", []) if l.get("access") == "sign-in"]
-    working += [l for k in c["courses"] for l in k.get("links", [])]
+    working += [l for k in c["courses"] for l in k.get("links", []) if not is_local_file(l["url"])]
     working.append({"label": "Individual Study Plan (ISP)", "url": c["study"]["isp_url"], "access": "sign-in"})
     return f"""
 <section id="links" aria-labelledby="links-h">
@@ -460,7 +460,7 @@ def build(out: Path) -> None:
         render_actions(c),
         render_publications(c),
         render_thesis(c),
-        render_courses(c),
+        render_courses(c, base),
         render_study(c),
         render_links(c),
         render_todo(c),

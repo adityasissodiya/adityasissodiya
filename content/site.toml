@@ -273,6 +273,10 @@ credits = "4.5"
 status_key = "ongoing"
 status_label = "Ongoing"
 
+[[courses.links]]
+label = "Methodology slides (PDF)"
+url = "assets/docs/research-methodology-dsr-2026-12-01.pdf"
+
 [[courses]]
 title = "Agentic AI Security, Identity, and Access Control (self-study)"
 code = ""
