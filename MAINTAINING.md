@@ -60,7 +60,8 @@ python3 -m http.server -d /tmp/preview 8000   # open http://localhost:8000/adity
 - **Documents (PDF):** put the file in `assets/docs/` and add it to a research entry as
   `url = "assets/docs/x.pdf"`; the build adds the base path. Before adding one, remove its metadata
   and black out email addresses and any link that grants access (for example a resubmission link
-  that works without logging in). Everything in `assets/` is published.
+  that works without logging in). Emails printed from Outlook also hide the recipient's address in
+  their links (SafeLinks URLs), so remove the links as well. Everything in `assets/` is published.
 - **Landing video:** `[profile.video]` in `content/site.toml` shows a video under the profile text.
   It takes the same fields as above, plus an optional `transcript`. The current video has its
   captions burned into the picture, so it has no `.vtt`. If the narration changes, change the
@@ -119,9 +120,13 @@ python3 -m http.server -d /tmp/preview 8000   # open http://localhost:8000/adity
 - rescue-ois manuscript title and author order: supplied by Aditya on 2026-10-28. On 2026-12-06
   Aditya asked to hide that paper (Command Succession under Intermittent Connectivity), which is
   no longer pursued. Its card, next action and to-do item were removed. Thesis direction no longer
-  names a paper for "Which order binds"; its wording is unchanged. As with the explainer video,
-  the two NCA 2026 PDFs the card linked were deleted from `assets/docs/` so that they are no
-  longer downloadable; git history keeps them.
+  names a paper for "Which order binds"; its wording is unchanged. At Aditya's request, the two
+  NCA 2026 PDFs the card linked now sit under the withdrawal paper's card, labelled as the
+  earlier rescue-ois paper. The decision PDF was redacted on 2026-12-06 with `mutool`. The four
+  LTU addresses and the workshop chair's address are blacked out, and the Outlook URL is gone from
+  the page headers and the title metadata. Its three links are also gone: a mailto and two
+  Outlook SafeLinks wrappers that carried the recipient's address. The unredacted version was
+  published from 1 to 6 December 2026 and remains in git history.
 - When Can Dispatch Treat a Rescue Assignment as Withdrawn?: status, next action and venue plan
   condensed from Aditya's supervisor update, supplied on 2026-12-06. It is a separate entry from
   the rescue-ois Command Succession manuscript, which that update did not change. The four

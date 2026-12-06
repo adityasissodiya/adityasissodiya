@@ -76,6 +76,17 @@ url = "https://iscram2027.com/call-for-papers.html"
 label = "ISCRAM 2027 important dates"
 url = "https://iscram2027.com/important-dates.html"
 
+# The earlier rescue-ois paper, "Authority-Aligned Linearization for Rescue-Service Incident Response
+# over Intermittent Edge Networks" (NCA 2026 paper 1571311054): the anonymised submission, and the
+# decision email with its three reviews, redacted on 2026-12-06 (addresses, links, Outlook URL).
+[[research.links]]
+label = "Earlier rescue-ois paper, as submitted to IEEE NCA 2026 (PDF)"
+url = "assets/docs/rescue-nca2026-submission.pdf"
+
+[[research.links]]
+label = "NCA 2026 decision and reviews (PDF)"
+url = "assets/docs/rescue-nca2026-decision-2026-09-10.pdf"
+
 [[research]]
 label = "Task-Scoped Authorization for Local AI Agents"
 label_note = "Working title. Possible paper with Casper Lundberg, Luleå University of Technology."
