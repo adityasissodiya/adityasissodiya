@@ -53,7 +53,7 @@ transcript = "Three companies share one machine's data. Who can access what? A f
 # (preparation, exploratory, review, published, ongoing).
 
 # The assignment-withdrawal paper, the successor to the rescue-ois working seed on command authority
-# at disconnected devices. It is separate from the Command Succession manuscript below.
+# at disconnected devices.
 [[research]]
 label = "When Can Dispatch Treat a Rescue Assignment as Withdrawn?"
 label_note = "Working draft, aimed at a full ISCRAM 2027 paper in the Volunteers in Crisis and Emergency Management track. Repository: rescue-ois (withdrawal-draft branch)."
@@ -75,34 +75,6 @@ url = "https://iscram2027.com/call-for-papers.html"
 [[research.links]]
 label = "ISCRAM 2027 important dates"
 url = "https://iscram2027.com/important-dates.html"
-
-[[research]]
-label = "Command Succession under Intermittent Connectivity: Enforcing and Reconciling Human Authority in Incident Response"
-label_note = "Repository: rescue-ois."
-authors = "Aditya Sissodiya, Eric Chiquito, Johan Kristiansson, and Ulf Bodin"
-status_key = "preparation"
-status_label = "In preparation"
-status_detail = "Approximately halfway to submission. An earlier version, \"Authority-Aligned Linearization for Rescue-Service Incident Response over Intermittent Edge Networks\" (paper 1571311054), was submitted to IEEE NCA 2026; on 10 September 2026 it was not selected for the main track and was redirected to an NCA workshop."
-summary = "Studies command succession in rescue-service incident response over intermittent links: who may give orders when the incident commander is cut off, how disconnected devices enforce that, and how orders given in the meantime are reconciled."
-to_confirm = ["Target venue (the repository README names ACM Transactions on Cyber-Physical Systems)", "Submission target date"]
-
-[[research.links]]
-label = "Manuscript (Overleaf)"
-url = "https://www.overleaf.com/project/6ae06464e4b8980fcb502764"
-access = "sign-in"
-
-[[research.links]]
-label = "Repository"
-url = "https://github.com/adityasissodiya/rescue-ois"
-
-# The anonymised NCA 2026 submission and the decision email with its three reviews.
-[[research.links]]
-label = "NCA 2026 submission (PDF)"
-url = "assets/docs/rescue-nca2026-submission.pdf"
-
-[[research.links]]
-label = "NCA 2026 decision and reviews (PDF)"
-url = "assets/docs/rescue-nca2026-decision-2026-09-10.pdf"
 
 [[research]]
 label = "Task-Scoped Authorization for Local AI Agents"
@@ -150,7 +122,8 @@ url = "assets/docs/equack-iotj-decision-2026-11-16.pdf"
 # Thesis direction: a working framing, shown after Ongoing research.
 # as_of is this section's own date; it is separate from site.status_date.
 # Each paper must match the start of a [[research]] label or a [[publications]] title. Its status
-# label is taken from that entry, and the build fails if there is no match.
+# label is taken from that entry, and the build fails if there is no match. A kind may leave out
+# paper and paper_note when no ongoing paper studies it.
 
 [direction]
 as_of = "2026-11-03"
@@ -174,8 +147,6 @@ paper_note = "studies this case."
 [[direction.kinds]]
 title = "Which order binds"
 text = "One person holds authority at a time, and effects may be irreversible. Incident command is the example: authority must stay attributable, including when it passes to a successor because the commander is cut off."
-paper = "Command Succession under Intermittent Connectivity"
-paper_note = "studies this case."
 
 # --------------------------------------------------------------------------------------------
 # Next-action tracker. Edit freely. Keep kind = "suggested" until an action is agreed.
@@ -183,12 +154,6 @@ paper_note = "studies this case."
 [[actions]]
 effort = "When Can Dispatch Treat a Rescue Assignment as Withdrawn?"
 next_action = "Reconstruct one withdrawal from an incident or exercise with the dispatcher who handled it: which decision depended on the volunteer's status, what the app showed at the time, and whether a phone or radio call gave dispatch enough information to act. Ask at the next supervision meeting for an introduction to a dispatcher or exercise lead who has handled volunteer stand-downs."
-kind = "suggested"
-target_date = ""
-
-[[actions]]
-effort = "rescue-ois"
-next_action = "List the remaining experiments, analysis and writing; confirm the target venue and a submission date."
 kind = "suggested"
 target_date = ""
 
@@ -437,7 +402,6 @@ date = "Spring 2028"
 
 [todo]
 items = [
-  "Target venue and submission date for rescue-ois",
   "Agreed scope and author list of the Task-Scoped Authorization paper",
   "Doctoral thesis title and research questions",
   "Which ongoing papers will form part of the doctoral thesis",

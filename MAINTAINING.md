@@ -43,7 +43,8 @@ python3 -m http.server -d /tmp/preview 8000   # open http://localhost:8000/adity
 - **Thesis direction:** edit `[direction]`, and set `as_of` when the framing changes (it is separate
   from `site.status_date`). Each `paper` must match the start of a `[[research]]` label or a
   `[[publications]]` title: its status label comes from that entry, and the build fails if there is
-  no match. Its `to_confirm` items are repeated in `[todo]`.
+  no match. A kind may leave out `paper` and `paper_note` when no ongoing paper studies it. Its
+  `to_confirm` items are repeated in `[todo]`.
 - **Next actions:** edit `[[actions]]`. Keep `kind = "suggested"` until the action is agreed;
   then use `kind = "confirmed"` and set `target_date = "YYYY-MM-DD"`. Leave dates empty when unknown.
 - **Courses:** fill `title`, `code`, `credits` from Ladok only. Canvas page numbers are not
@@ -115,7 +116,12 @@ python3 -m http.server -d /tmp/preview 8000   # open http://localhost:8000/adity
   manuscript and its Overleaf project, supplied by Aditya on 2026-11-24. The share token in the
   supplied link was left out. The journal uses single-anonymized review, so the paper can be named.
   The one-line summary now paraphrases the revised abstract.
-- rescue-ois manuscript title and author order: supplied by Aditya on 2026-10-28.
+- rescue-ois manuscript title and author order: supplied by Aditya on 2026-10-28. On 2026-12-06
+  Aditya asked to hide that paper (Command Succession under Intermittent Connectivity), which is
+  no longer pursued. Its card, next action and to-do item were removed. Thesis direction no longer
+  names a paper for "Which order binds"; its wording is unchanged. As with the explainer video,
+  the two NCA 2026 PDFs the card linked were deleted from `assets/docs/` so that they are no
+  longer downloadable; git history keeps them.
 - When Can Dispatch Treat a Rescue Assignment as Withdrawn?: status, next action and venue plan
   condensed from Aditya's supervisor update, supplied on 2026-12-06. It is a separate entry from
   the rescue-ois Command Succession manuscript, which that update did not change. The four
@@ -152,7 +158,6 @@ python3 -m http.server -d /tmp/preview 8000   # open http://localhost:8000/adity
 
 ## Maintenance checklist (information still missing)
 
-- [ ] Target venue and submission date for rescue-ois
 - [ ] Agreed scope and author list of the Task-Scoped Authorization paper (with Casper Lundberg)
 - [ ] Doctoral thesis title and research questions
 - [ ] Which ongoing papers will form part of the doctoral thesis

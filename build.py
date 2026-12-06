@@ -156,7 +156,7 @@ def render_direction(c: dict) -> str:
     <article class="card">
       <h3>{e(k['title'])}</h3>
       <p>{e(k['text'])}</p>
-      <p class="paper">{paper_ref(c, k['paper'])} {e(k['paper_note'])}</p>
+      {f'<p class="paper">{paper_ref(c, k["paper"])} {e(k["paper_note"])}</p>' if k.get("paper") else ""}
     </article>""" for k in d["kinds"])
     return f"""
 <section id="thesis-direction" class="direction" aria-labelledby="direction-h">
