@@ -15,7 +15,7 @@ description = "PhD research on access control in data ecosystems at Luleå Unive
 base_url = "https://adityasissodiya.github.io/adityasissodiya/"
 # The date the content below was last checked. Change it only when you review the content,
 # not when you fix typos or styling.
-status_date = "2026-11-24"
+status_date = "2026-12-06"
 
 [profile]
 name = "Aditya Sissodiya"
@@ -51,6 +51,30 @@ transcript = "Three companies share one machine's data. Who can access what? A f
 # --------------------------------------------------------------------------------------------
 # Ongoing research. status_label is shown as visible text; status_key picks its colour
 # (preparation, exploratory, review, published, ongoing).
+
+# The assignment-withdrawal paper, the successor to the rescue-ois working seed on command authority
+# at disconnected devices. It is separate from the Command Succession manuscript below.
+[[research]]
+label = "When Can Dispatch Treat a Rescue Assignment as Withdrawn?"
+label_note = "Working draft, aimed at a full ISCRAM 2027 paper in the Volunteers in Crisis and Emergency Management track. Repository: rescue-ois (withdrawal-draft branch)."
+status_key = "preparation"
+status_label = "In preparation"
+status_detail = "Shifted on 6 December 2026 from command authority at disconnected devices to a question about volunteer dispatch. The draft includes four scripted cases; in two of them the dispatch console looks identical, although one volunteer has turned back and the other is still travelling. The field study is still ahead. The Completed Research deadline is 11 January 2027, with decisions scheduled for 12 February 2027; a January submission depends on having a completed finding. If ISCRAM declines the paper, its reviews will show what needs strengthening; IEEE SRDS would be pursued if a failure under intermittent communication can be reproduced and its effect on dispatch decisions measured against ordinary acknowledgments, retries, and phone or radio fallback."
+summary = "Studies what a dispatcher can do next when a volunteer has accepted a rescue assignment, dispatch has withdrawn it, and no reply has come back."
+to_confirm = []
+
+[[research.links]]
+label = "Repository (withdrawal-draft branch)"
+url = "https://github.com/adityasissodiya/rescue-ois/tree/withdrawal-draft"
+
+# The official ISCRAM 2027 pages for the track and the CoRe dates, checked on 2026-12-06.
+[[research.links]]
+label = "ISCRAM 2027 call for papers"
+url = "https://iscram2027.com/call-for-papers.html"
+
+[[research.links]]
+label = "ISCRAM 2027 important dates"
+url = "https://iscram2027.com/important-dates.html"
 
 [[research]]
 label = "Command Succession under Intermittent Connectivity: Enforcing and Reconciling Human Authority in Incident Response"
@@ -155,6 +179,12 @@ paper_note = "studies this case."
 
 # --------------------------------------------------------------------------------------------
 # Next-action tracker. Edit freely. Keep kind = "suggested" until an action is agreed.
+
+[[actions]]
+effort = "When Can Dispatch Treat a Rescue Assignment as Withdrawn?"
+next_action = "Reconstruct one withdrawal from an incident or exercise with the dispatcher who handled it: which decision depended on the volunteer's status, what the app showed at the time, and whether a phone or radio call gave dispatch enough information to act. Ask at the next supervision meeting for an introduction to a dispatcher or exercise lead who has handled volunteer stand-downs."
+kind = "suggested"
+target_date = ""
 
 [[actions]]
 effort = "rescue-ois"

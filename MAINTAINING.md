@@ -116,6 +116,14 @@ python3 -m http.server -d /tmp/preview 8000   # open http://localhost:8000/adity
   supplied link was left out. The journal uses single-anonymized review, so the paper can be named.
   The one-line summary now paraphrases the revised abstract.
 - rescue-ois manuscript title and author order: supplied by Aditya on 2026-10-28.
+- When Can Dispatch Treat a Rescue Assignment as Withdrawn?: status, next action and venue plan
+  condensed from Aditya's supervisor update, supplied on 2026-12-06. It is a separate entry from
+  the rescue-ois Command Succession manuscript, which that update did not change. The four
+  scripted cases are the synthetic fixture in `withdrawal/` on the rescue-ois `withdrawal-draft`
+  branch, not field data. The ISCRAM 2027 track, CoRe deadline (11 January 2027) and notification
+  date (12 February 2027) were checked against the official call and important-dates pages on
+  2026-12-06. ISCRAM reviews double-blind; its call asks for an anonymous submission and says
+  nothing about naming the work elsewhere.
 - Task-Scoped Authorization: working title, Casper Lundberg's LTU profile and the Overleaf
   project supplied by Aditya on 2026-10-28. The Overleaf share token in the supplied link was
   deliberately left out; the page links the plain project URL, which requires sign-in.
